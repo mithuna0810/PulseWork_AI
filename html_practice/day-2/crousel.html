@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: pink;
+        }
+        .frame{
+            height: 700px;
+            width: 100%;
+            /* background-color: palevioletred; */
+            overflow: hidden;
+        }
+        .parent{
+            height: 100%;
+            width: 500%;
+            /* background-color: pink; */
+            display: flex;
+
+        }
+        .banner{
+            height: 90%;
+            width: 20%;
+            /* background-color: rgb(132, 30, 47); */
+            font-size: 50px;
+        }
+        img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+     <div class="frame">
+        <div class="parent" id="parent">
+           <div class="banner">
+              <img src="./pixel-image-1.jpg" alt="">
+           </div>
+           <div class="banner">
+              <img src="./pixel-image-2.jpg" alt="">
+           </div>
+           <div class="banner">
+              <img src="./pixel-image-3.jpg" alt="">
+           </div>
+           <div class="banner">
+              <img src="./pixel-image-4.jpg" alt="">
+           </div>
+           <div class="banner">
+              <!-- <img src="./pixel-image-5.jpg" alt=""> -->
+                 <img src="./pixel-image-1.jpg" alt="">
+           </div>
+        </div>
+     </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./crousel.js"></script>
+</body>
+</html>

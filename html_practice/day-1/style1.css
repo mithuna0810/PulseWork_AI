@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    height: 100%;
+    width:100%;
+    background-color: brown;
+    /*background-image: url("./scene_poster_images.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover; */
+}
+
+.box{
+    height: 500px;
+    width: 500px;
+    background-color:goldenrod;
+    text-align: center;
+    padding-top: 150px;
+    margin-top: 50px;
+    margin-left: 300px;
+    border-radius: 20px;
+    border-width: 10px;
+    border-style: dashed;
+    border-color: black;
+}
+
+
+.parent{
+    height: 500px;
+    width: 100%;
+    background-color: pink;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
+}
+
+.child{
+    height: 50%;
+    width: 20%;
+    background-color: palevioletred;
+
+}

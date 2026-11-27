@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #fff;
+            color: black;
+        }
+        .dark{
+            background-color: black;
+            color: white;
+        }
+        #box{
+            height: 300px;
+            width: 400px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+    <h1>Mithuna</h1>
+    </div>
+    <button onclick="change()">Change Color</button>
+    <button onclick="previous()">Previous Color</button> 
+    
+    <button onmouseenter="change()">Change Color</button>
+    <button onmouseenter="previous()">Previous Color</button>
+
+    <button onmouseleave="change()">Change Color</button>
+    <button onmouseleave="previous()">Previous Color</button>
+
+     <button onmouseover="change()">Change Color</button>
+    <button onmouseover="previous()">Previous Color</button>
+    
+      <button ondblclick="change()">Double Click</button>
+     <button onmousedown="change()">Mouse Down</button>
+
+     <button onmouseup="change()">Mouse Up</button>
+     <div id="box" onmousemove="change()"></div>
+
+     <input onkeydown="change()" placeholder="Press any key">
+     <input onkeyup="change()" placeholder="Release any key">
+
+     <input oninput="change()" placeholder="Enter your name">
+     <input onchange="change()" placeholder="Enter your name">
+
+     <input onfocus="change()" placeholder="Click here">
+     <input onblur="change()" placeholder="Click here">
+
+     <form onsubmit="change()">
+        <input type="text">
+        <button type="submit">Submit</button>
+     </form>
+    <h1>Mithuna</h1>
+    
+    <button onclick="Toggle()">Toggle</button>
+   <script src="./script.js"></script> 
+</body>
+</html>

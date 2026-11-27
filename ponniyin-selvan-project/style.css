@@ -1,0 +1,509 @@
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(79, 4, 4);
+}
+
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    background-color: antiquewhite;
+    background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(245, 64, 64, 1) 0%, rgba(240, 186, 110, 1) 62%);
+}
+
+
+header {
+    min-height: 80px;
+    width: 100%;
+    background-color: bisque;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position:fixed;
+    z-index: 1;
+}
+
+h1 {
+    font-size: 35px;
+    padding: 20px;
+    color: rgb(94, 63, 23);
+}
+
+
+ul {
+    display: flex;
+    gap: 50px;
+    font-size: 25px;
+    font-weight: 500;
+    list-style-type: none;
+    padding: 20px;
+}
+
+li a {
+    color: rgba(21, 2, 2, 0.986);
+    text-decoration: none;
+}
+
+li a:hover {
+    color: white;
+}
+
+
+
+#home {
+    height: 90vh;
+    width: 100%;
+    background-color: bisque;
+}
+
+video {
+    height: 100%;
+    width: 100%;
+    background-color: blanchedalmond;
+    object-fit: cover;
+}
+
+
+
+#about {
+    min-height: 500px;
+    width: 100%;
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 25px;
+}
+
+
+
+.poster {
+    height: 450px;
+    width: 300px;
+    background-color: lavenderblush;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+.info {
+    min-height: 450px;
+    width: 500px;
+    background-color: blanchedalmond;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+
+.poster:hover {
+    box-shadow: 0 0 30px goldenrod;
+}
+
+
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    padding: 5px;
+}
+
+h3 {
+    text-align: center;
+    font-size: 20px;
+    padding: 5px;
+}
+
+
+
+p {
+    text-align: center;
+    letter-spacing: 1px;
+    padding: 5px;
+}
+
+
+#cast {
+    min-height: 700px;
+    width: 100%;
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+
+
+.actor {
+    height: 400px;
+    width: 400px;
+    background-color: blanchedalmond;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+
+.pics {
+    height: 70%;
+    width: 100%;
+    background-color: rgb(109, 92, 92);
+    position: relative;
+}
+
+
+.fp {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+
+.bp {
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    transition: 1s;
+}
+
+
+
+.pics:hover .bp {
+    opacity: 1;
+}
+
+
+button {
+    height: 40px;
+    width: 100%;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    background-color: brown;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkred;
+}
+
+#songs {
+    min-height: 400px;
+    width: 100%;
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+
+
+.song {
+    height: 150px;
+    width: 350px;
+    background-color: blanchedalmond;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+
+audio {
+    width: 90%;
+}
+
+
+
+.song:hover {
+    box-shadow: 0 0 20px goldenrod;
+}
+
+
+.song a {
+    display: block;
+    width: 120px;
+}
+
+.song button {
+    height: 40px;
+    width: 100%;
+    cursor: pointer;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    background-color: brown;
+}
+
+@media screen and (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        height: auto;
+    }
+
+    ul {
+        gap: 25px;
+        font-size: 20px;
+    }
+
+    #about {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .info {
+        width: 90%;
+    }
+
+    #cast {
+        height: auto;
+    }
+
+    #songs {
+        height: auto;
+    }
+
+}
+
+
+@media screen and (max-width: 500px) {
+
+    h1 {
+        font-size: 25px;
+    }
+
+    ul {
+        gap: 15px;
+        font-size: 16px;
+    }
+
+    #home {
+        height: 50vh;
+    }
+
+    .poster {
+        width: 90%;
+    }
+
+    .info {
+        width: 100%;
+    }
+
+    .actor {
+        width: 100%;
+    }
+
+    .song {
+        width: 100%;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+}
+
+
+
+/* FOOTER */
+
+#footer {
+    min-height: 350px;
+    width: 100%;
+    background-color: bisque;
+}
+
+
+/* Three main columns */
+
+.foot {
+    min-height: 250px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+}
+
+
+/* SOCIAL MEDIA */
+
+.social {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+.social h2 {
+    font-size: 30px;
+}
+
+.icons {
+    display: flex;
+    gap: 35px;
+}
+
+.icons a {
+    font-size: 35px;
+    color: rgb(79, 4, 4);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.icons a:hover {
+    color: brown;
+    transform: scale(1.2);
+}
+
+
+/* QUICK LINKS */
+
+.quick-links {
+    width: 25%;
+    text-align: center;
+}
+
+.quick-links h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.quick-links ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+}
+
+.quick-links li a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.quick-links li a:hover {
+    color: brown;
+}
+
+
+/* PAYMENTS */
+
+.payments {
+    width: 30%;
+    text-align: center;
+}
+
+.payments h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.payment-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 10px;
+}
+
+.payment-icons i {
+    color: white;
+    font-size: 35px;
+}
+
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+    width: 100%;
+    border-top: 1px solid white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.footer-links a,
+.footer-links span {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: brown;
+}
+
+.footer-bottom p {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* TABLET AND MOBILE */
+
+@media screen and (max-width: 700px) {
+
+    .foot {
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 15px;
+    }
+
+    .social,
+    .quick-links,
+    .payments {
+        width: 100%;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .footer-bottom p {
+        font-size: 16px;
+    }
+
+}
